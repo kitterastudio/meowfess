@@ -59,7 +59,9 @@ Claude дээрх хувилбар (artifact) нь ижил файл; нэгий
 ## Тоолуур
 - Тоглолт эхлэх/дуусах бүрд `log_helchih_play` (`db/helchih_plays.sql`) руу нэг мөр явна.
 - **Сервер = Kittera-гийн өөрийн сервер** (2026-12-07-нөөс): сайт `https://api.kittera.com/rpc/<функц>` дууддаг, DB нь
-  `/opt/games` (Postgres + PostgREST + Caddy). SQL ажиллуулах команд нь `db/*.sql`-ийн толгойд. Өөр серверт ХОЛБОХГҮЙ.
+  `/opt/games` (Postgres + PostgREST + Caddy). Өөр серверт ХОЛБОХГҮЙ. SQL серверт хүргэх = `main`-д нэгтгэх (2026-12-18, Mac, SSH хэрэггүй):
+  сервер 5 минут тутам kittera-site-ийн `tools/server_sync.py`-аар өөрчлөгдсөн `db/*.sql`-ийг ажиллуулна (дүрэм: kittera-site CLAUDE.md
+  «Серверт хүргэх»; дата устгах SQL зөвшөөрөл хүлээнэ). Үр дүн: `POST https://api.kittera.com/rpc/ops_status`.
   Нэр, асуулт ЯВУУЛАХГҮЙ: зөвхөн тоо, багц, санамсаргүй дугаар. Claude-ын хуудсан дотор тоолохгүй.
 - Хүснэгт гаднаас хаалттай; тоог kittera.com/admin/ эсвэл серверээс уншина:
   `select count(distinct game) from helchih_plays where kind = 'start' and not is_test;`
