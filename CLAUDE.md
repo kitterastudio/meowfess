@@ -15,10 +15,8 @@ Claude дээрх хувилбар (artifact) нь ижил файл; нэгий
 - Шар дэвсгэр дээрх ДАН хар муур = студийн лого. Энэ тоглоомын материалд зөвхөн энэ тоглоомын өөрийн дүрсийг (`icon.svg`) ашигла.
 - Репо зөвхөн `kitterastudio` дансанд, commit-ийн зохиогч `Kittera <noreply@kittera.com>`. Өөр компани, хүний нэр, имэйл репод гаргахгүй.
   Commit бүрийг `git -c user.name=Kittera -c user.email=noreply@kittera.com commit ...`, PR-ыг ЗӨВХӨН rebase-ээр нэгтгэ (author.yml шалгана).
-  ⛔ Үүлэнд (Chimunllc) PR-ыг GitHub-аар (`gh pr merge`, товч) БҮҮ нэгтгэ: нэгтгэсэн данс commit-ийн «хийсэн хүн» болж Chimun нэр орно
-  (2026-12-19-нд нэг удаа болсон). `author` ногоон болсны дараа main-ыг шууд урагшлуул: main хөдөлсөн бол
-  `git -c user.name=Kittera -c user.email=noreply@kittera.com rebase origin/main` → push → шалгалт ногоон → `git push origin HEAD:main`.
-  GitHub PR-ыг өөрөө «merged» болгоно. Mac (kitterastudio): `gh pr merge N --rebase` болно.
+  Mac (kitterastudio): `gh pr merge N --rebase`. Үүлэн сессийн дүрэм бүтнээрээ kittera-site CLAUDE.md «Commit-ийн зохиогч»:
+  GitHub-т зөвхөн `kittera-push`-аар (орчны тусдаа түлхүүр) бичнэ, ⛔ GitHub API-аар бичихгүй, PR нээхгүй.
 - Шинэ тоглоом = `kitterastudio` дор шинэ репо + kittera.com-ын жагсаалт + удирдлагын ижил 5 хэмжүүр (kittera-site `CLAUDE.md`, «Шинэ тоглоом нэмэх»).
 
 ## Бүтэц
