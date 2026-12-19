@@ -14,6 +14,7 @@ Claude дээрх хувилбар (artifact) нь ижил файл; нэгий
   Өдөр бүрийн шалгалт зөрүүг https://kittera.com/admin/structure.html-д «Засах» гэж гаргаж, эзэнд мэдэгдэнэ.
 - Шар дэвсгэр дээрх ДАН хар муур = студийн лого. Энэ тоглоомын материалд зөвхөн энэ тоглоомын өөрийн дүрсийг (`icon.svg`) ашигла.
 - Репо зөвхөн `kitterastudio` дансанд, commit-ийн зохиогч `Kittera <noreply@kittera.com>`. Өөр компани, хүний нэр, имэйл репод гаргахгүй.
+  Commit бүрийг `git -c user.name=Kittera -c user.email=noreply@kittera.com commit ...`, PR-ыг ЗӨВХӨН rebase-ээр нэгтгэ (author.yml шалгана).
 - Шинэ тоглоом = `kitterastudio` дор шинэ репо + kittera.com-ын жагсаалт + удирдлагын ижил 5 хэмжүүр (kittera-site `CLAUDE.md`, «Шинэ тоглоом нэмэх»).
 
 ## Бүтэц
